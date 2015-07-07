@@ -8,7 +8,15 @@ Welcome to Bluefire OS, Bluefire is a didactic OS that was created to show every
 * Open source Protocols - Only open source data constructs are used I.E. ext2 everywhere no fat12
 * One effective way only - The goal is understanding not ubiquity so the OS is designed to work on a reference architecture and nothing else.
 
-[[Chapter 1 | Chapter-1]]
+[[Chapter 1 - hello world boot sector | Chapter-1]]
+[[Chapter 2 - functional boot sector that loads stage 2 and displays message| Chapter-2]]
+[[Chapter 3 - stage 2 enable a20, GDT, map memory, load kernel, enable paging, hello world from kernel| Chapter-3]]
+[[Chapter 4 - | Chapter-4]]
+[[Chapter 5 - | Chapter-5]]
+[[Chapter 6 - | Chapter-6]]
+[[Chapter 7 - | Chapter-7]]
+[[Chapter 8 - | Chapter-8]]
+[[Chapter 9 - | Chapter-9]]
 
  
 
