@@ -7,6 +7,9 @@ Welcome to Bluefire OS, Bluefire is a didactic OS that was created to show every
 * Self contained - Contains all code needed from power up to Application space (I.E. no grub)
 * Open source Protocols - Only open source data constructs are used I.E. ext2 everywhere no fat12
 * One effective way only - The goal is understanding not ubiquity so the OS is designed to work on a reference architecture and nothing else.
+
+![](https://raw.githubusercontent.com/wiki/orionempire/blue-fire-os/images/bluefire_00.00.01.png)
+
  
 
 
