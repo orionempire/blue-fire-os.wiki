@@ -1,6 +1,6 @@
 Under construction
 - Install Ubuntu 14.04 LTS. (Later versions wont work as bochs does not have GDB stubs enabled)
 - Download eclipse to /opt/eclipse.
-- #chown X.X /opt/eclipse
+- chown \<user>.\<group> /opt/eclipse
 - sudo apt-get install openjdk-7-jre-headless bochs bochs-sdl nasm
-- <TBD> Import git project
+- \<TBD> Import git project or use virtual box (change /etc/groups to vboxsf:x:999:\<user>
