@@ -3,4 +3,4 @@ Under construction
 - Download eclipse to /opt/eclipse.
 - chown \<user>.\<group> /opt/eclipse
 - sudo apt-get install openjdk-7-jre-headless bochs bochs-sdl nasm
-- \<TBD> Import git project or use virtual box (change /etc/groups to vboxsf\:x\:999:\<user>
+- \<TBD> Import git project or use virtual box (change /etc/groups to `vboxsf:x:999:<user>` )
