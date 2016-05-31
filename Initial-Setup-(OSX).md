@@ -3,10 +3,12 @@ Setup IDE
 - Unzip into Applications
 - (?Install Java)
 - File -> Import... -> Git -> Project from Git -> Clone URI -> (https://github.com/orionempire/blue-fire-os) -> (select location(/Users/\<name>/git/blue-fire-os)) -> Import as a general project
-Setup Build Server
 
+Setup Build Server
+- Download and Install Ubuntu 14.04 LTS. (Later versions wont work as bochs does not have GDB stubs enabled)
+- 
 Under construction
-- Install Ubuntu 14.04 LTS. (Later versions wont work as bochs does not have GDB stubs enabled)
+
 - Download eclipse (cpp x64) to /opt/eclipse.
 - chown \<user>.\<group> /opt/eclipse
 - sudo apt-get install openjdk-7-jre-headless bochs bochs-sdl nasm
