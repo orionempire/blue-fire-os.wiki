@@ -1,3 +1,10 @@
+Setup IDE
+- Download http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2
+- Unzip into Applications
+- (?Install Java)
+- 
+Setup Build Server
+
 Under construction
 - Install Ubuntu 14.04 LTS. (Later versions wont work as bochs does not have GDB stubs enabled)
 - Download eclipse (cpp x64) to /opt/eclipse.
