@@ -7,6 +7,7 @@
 # Setup Build Server
 - Download and Install Ubuntu 14.04 LTS in virtualbox. (Later versions wont work as bochs does not have GDB stubs enabled)
 - sudo apt-get install bochs bochs-sdl nasm gcc-multilib
+- share location(/Users/\<name>/git/blue-fire-os/blue_fire_os) with virtualbox
 
 Under construction
 
