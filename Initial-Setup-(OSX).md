@@ -6,7 +6,7 @@ Setup IDE
 
 Setup Build Server
 - Download and Install Ubuntu 14.04 LTS. (Later versions wont work as bochs does not have GDB stubs enabled)
-- 
+- sudo apt-get install bochs bochs-sdl nasm gcc-multilib
 Under construction
 
 - Download eclipse (cpp x64) to /opt/eclipse.
