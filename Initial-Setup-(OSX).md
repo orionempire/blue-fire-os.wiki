@@ -18,11 +18,3 @@
 - Launch the OS in bochs  
 `#cd /media/sf_blue_fire_os/blue-fire-os/bluefire-00.00/bluefire-00.00.01/build/`  
 `#./launch_bochs.sh`
-
-Under construction
-
-- Download eclipse (cpp x64) to /opt/eclipse.
-- chown \<user>.\<group> /opt/eclipse
-- sudo apt-get install openjdk-7-jre-headless bochs bochs-sdl nasm
-- Enable 32 bit compliation in gcc -> sudo apt-get install gcc-multilib
-- \<TBD> Import git project or use virtual box (change /etc/groups to `vboxsf:x:999:<user>` )
