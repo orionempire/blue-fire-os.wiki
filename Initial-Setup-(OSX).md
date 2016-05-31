@@ -1,12 +1,13 @@
-Setup IDE
+# Setup IDE
 - Download http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2
 - Unzip into Applications
 - (?Install Java)
 - File -> Import... -> Git -> Project from Git -> Clone URI -> (https://github.com/orionempire/blue-fire-os) -> (select location(/Users/\<name>/git/blue-fire-os)) -> Import as a general project
 
-Setup Build Server
+# Setup Build Server
 - Download and Install Ubuntu 14.04 LTS. (Later versions wont work as bochs does not have GDB stubs enabled)
 - sudo apt-get install bochs bochs-sdl nasm gcc-multilib
+
 Under construction
 
 - Download eclipse (cpp x64) to /opt/eclipse.
