@@ -8,6 +8,16 @@
 - Download and Install Ubuntu 14.04 LTS in virtualbox. (Later versions wont work as bochs does not have GDB stubs enabled)
 - sudo apt-get install bochs bochs-sdl nasm gcc-multilib
 - share location(/Users/\<name>/git/blue-fire-os/blue_fire_os) with virtualbox
+- sudo vi /etc/group
+- change entry to `vboxsf:x:999:<user>`
+
+# Build and run
+- In Ubuntu build OS  
+`#cd /media/sf_blue_fire_os/blue-fire-os/bluefire-00.00/bluefire-00.00.01/`  
+`#sudo ./master_build.sh`  
+- Launch the OS in bochs  
+`#cd /media/sf_blue_fire_os/blue-fire-os/bluefire-00.00/bluefire-00.00.01/build/`  
+`#./launch_bochs.sh`
 
 Under construction
 
